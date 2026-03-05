@@ -1,0 +1,12 @@
+D:\Users\nihat\source\ASP.NET\Practise1\wwwroot\images\cars\bmw-x5.jpg
+D:\Users\nihat\source\ASP.NET\Practise1\wwwroot\images\cars\ferrari-enzo.jpg
+D:\Users\nihat\source\ASP.NET\Practise1\wwwroot\images\cars\ford-focus.jpg
+D:\Users\nihat\source\ASP.NET\Practise1\wwwroot\images\cars\ford-raptor.jpg
+D:\Users\nihat\source\ASP.NET\Practise1\wwwroot\images\cars\hyundai-staria.jpg
+D:\Users\nihat\source\ASP.NET\Practise1\wwwroot\images\cars\jeep-renegade.jpg
+D:\Users\nihat\source\ASP.NET\Practise1\wwwroot\images\cars\lexus.jpg
+D:\Users\nihat\source\ASP.NET\Practise1\wwwroot\images\cars\mini-cooper.jpg
+D:\Users\nihat\source\ASP.NET\Practise1\wwwroot\images\cars\range-rover.jpg
+D:\Users\nihat\source\ASP.NET\Practise1\wwwroot\images\cars\toyota-rav.jpg
+D:\Users\nihat\source\ASP.NET\Practise1\wwwroot\images\cars\toyota-rav4.jpg
+D:\Users\nihat\source\ASP.NET\Practise1\wwwroot\images\cars\vw-polo.jpg
